@@ -11,8 +11,8 @@
   "personal": {
     "name": "Santiago Martínez Novoa",
     "title": {
-      "es": "Investigador en Machine Learning | NLP Multilingüe y Evaluación Confiable de LLMs",
-      "en": "Machine Learning Researcher | Multilingual NLP & Trustworthy LLM Evaluation"
+      "es": "Investigador en Machine Learning | NLP Multilingüe e IA Multimodal",
+      "en": "Machine Learning Researcher | Multilingual NLP & Multimodal AI"
     },
     "contact": {
       "email": "s.martinezn@uniandes.edu.co",
@@ -23,8 +23,8 @@
       "location": "Bogotá, Colombia"
     },
     "research_interests": {
-      "es": "Mi investigación busca que los modelos de lenguaje sean confiables para las personas y lenguas peor atendidas. Estudio NLP multilingüe y transferencia cross-lingüe hacia lenguas de bajos recursos, y cómo evaluar modelos con pocos datos etiquetados: decidir sin etiquetas cuándo un modelo basta, LLM-as-judge, evaluación con rúbricas y benchmarks con fundamento cultural. Lo aplico en contextos de alto impacto como la salud y la educación, donde también construyo sistemas de machine learning en producción para la consejería académica y el éxito estudiantil.",
-      "en": "My research focuses on making language models reliable for the people and languages they serve worst. I study multilingual NLP and cross-lingual transfer for low-resource languages, and how to evaluate models where labeled data is scarce: deciding when a model is good enough without labels, LLM-as-judge and rubric-based evaluation, and culturally grounded benchmarks. I apply this in high-stakes settings such as health and education, where I also build production machine learning systems for academic advising and student success."
+      "es": "Mi investigación se centra en NLP multilingüe y modelos multimodales que funcionen para lenguas de bajos recursos y subrepresentadas, con énfasis en la transferencia cross-lingüe y en una evaluación con fundamento cultural. En paralelo, construyo sistemas de datos y de machine learning en producción para la educación superior, desde la analítica del aprendizaje hasta la predicción del éxito estudiantil.",
+      "en": "My research focuses on multilingual NLP and multimodal models that work for low-resource and underrepresented languages, with an emphasis on cross-lingual transfer and culturally grounded evaluation. In parallel, I build production data and machine learning systems for higher education, from learning analytics to student-success prediction."
     }
   },
   "education": [
@@ -178,8 +178,8 @@
           "en": "Enabled the university to save approximately $100K USD annually by replacing an external academic counseling platform."
         },
         {
-          "es": "Co-implementé un sistema de detección de riesgo que alerta a los actores clave sobre más de 1000 casos críticos estudiantiles.",
-          "en": "Co-implemented a risk detection system that alerts stakeholders about over 1000 critical student cases."
+          "es": "Co-implementé un sistema de detección de riesgo que alerta a los actores clave sobre más de 3.400 casos críticos estudiantiles.",
+          "en": "Co-implemented a risk detection system that alerts stakeholders about over 3,400 critical student cases."
         },
         {
           "es": "Diseñé e implementé la arquitectura completa de datos de la unidad en Databricks, siguiendo una arquitectura medallón y automatizando completamente los pipelines de procesamiento y almacenamiento de información institucional.",
@@ -200,8 +200,8 @@
           "en": "Replaced external counseling platform, saving the university ~$100K USD annually"
         },
         {
-          "es": "Co-implementé un sistema de alertas para más de 1000 casos críticos estudiantiles",
-          "en": "Co-implemented system alerting over 1000 critical student cases"
+          "es": "Co-implementé un sistema de alertas para más de 3.400 casos críticos estudiantiles",
+          "en": "Co-implemented system alerting over 3,400 critical student cases"
         },
         {
           "es": "Implementé la arquitectura medallón de la unidad en Databricks, automatizando por completo los pipelines institucionales",
@@ -1206,8 +1206,8 @@
         "en": "Dejar Huella Award"
       },
       "description": {
-        "es": "Reconocimiento de la Universidad de los Andes al impacto de un equipo en la comunidad universitaria. Otorgado por “No Estás Solx”, una plataforma de acompañamiento entre pares construida por estudiantes que atiende a más de 56.000 estudiantes activos, con cerca de 1.000 conexiones diarias a los apoyos institucionales.",
-        "en": "Universidad de los Andes recognition for team impact on the university community. Awarded for “No Estás Solx,” a student-built peer-support platform serving 56,000+ active students with ~1,000 daily connections to institutional support."
+        "es": "Reconocimiento de la Universidad de los Andes al impacto de un equipo en la comunidad universitaria. Otorgado por “No Estás Solx”, una plataforma de acompañamiento entre pares construida por estudiantes que atiende a más de 56.000 estudiantes, con cerca de 1.000 conexiones diarias a los apoyos institucionales.",
+        "en": "Universidad de los Andes recognition for team impact on the university community. Awarded for “No Estás Solx,” a student-built peer-support platform serving 56,000+ students with ~1,000 daily connections to institutional support."
       },
       "description_short": {
         "es": "Reconocimiento interno de impacto de Uniandes, por una plataforma de acompañamiento entre pares que atiende a más de 56.000 estudiantes.",
